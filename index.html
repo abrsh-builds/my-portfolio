@@ -4,7 +4,6 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Abreham Abyu| Portfolio</title>
-    <link rel="stylesheet" href="fontawesome-free-7.3.1-web/css/all.min.css" />
 
     <link href="style.css?v=2" rel="stylesheet" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -18,8 +17,7 @@
     <header>
       <nav>
         <div class="logo">
-          <i class="fa-solid fa-code"></i>
-          Abrsh<span>Builds</span>
+          <span class="purple">A</span>breham<span class="purple">A</span>byu
         </div>
 
         <ul class="nav-links">
@@ -31,6 +29,7 @@
         </ul>
       </nav>
     </header>
+
     <section class="hero section" id="home">
       <div class="hero-text">
         <div class="left">
@@ -67,12 +66,18 @@
         </div>
       </div>
     </section>
+
     <section class="about section" id="about">
       <h2 class="section-title">About Me</h2>
       <div class="about-container">
         <div class="about-card card">
           <h3>
-            <i class="icons fa-solid fa-user-tie"></i>
+            <img
+              src="assets/icons/userTie.svg"
+              alt=""
+              class="icons ui-icon"
+              aria-hidden="true"
+            />
             Who I Am
           </h3>
           <p>
@@ -84,10 +89,16 @@
         </div>
         <div class="about-card card">
           <h3>
-            <i class="icons fa-solid fa-bullseye"></i> What I'm Working Toward
+            <img
+              src="assets/icons/target.png"
+              alt=""
+              class="icons ui-icon"
+              aria-hidden="true"
+            />
+            What I'm Working Toward
           </h3>
           <p>
-            Currently expanding into full-stack development by using react, with
+            Currently expanding into full-stack development by using React, with
             the goal of building production-ready software as a full-stack
             developer. I approach every project the same way: plan it, build it,
             break it, and fix it until it's solid.
@@ -95,38 +106,10 @@
         </div>
       </div>
     </section>
+
     <section class="skills section" id="skills">
       <h2 class="section-title">My Skills</h2>
-      <div class="bar-container">
-        <span>HTML <i class="skill fa-brands fa-html5"></i></span>
-        <div class="bar">
-          <div class="progress" data-width="90"></div>
-        </div>
-      </div>
-      <div class="bar-container">
-        <span>CSS <i class="skill fa-brands fa-css3"></i></span>
-        <div class="bar">
-          <div class="progress" data-width="83"></div>
-        </div>
-      </div>
-      <div class="bar-container">
-        <span>JavaScript <i class="skill fa-brands fa-js"></i></span>
-        <div class="bar">
-          <div class="progress" data-width="80"></div>
-        </div>
-      </div>
-      <div class="bar-container">
-        <span>Git<i class="skill fa-brands fa-git-alt"></i> </span>
-        <div class="bar">
-          <div class="progress" data-width="65"></div>
-        </div>
-      </div>
-      <div class="bar-container">
-        <span>C++ <i class="skill fa-solid fa-code"></i></span>
-        <div class="bar">
-          <div class="progress" data-width="85"></div>
-        </div>
-      </div>
+
       <div class="skill-container">
         <div class="skills-main">
           <div class="skills-description">
@@ -143,71 +126,85 @@
 
           <div class="programming-languages skill-card">
             <h3 class="icon-description">Frontend Technologies</h3>
-            <div class="frontend-languages">
+            <div class="frontend-languages skills-list">
               <div class="skill-item card">
-                <i class="fa-brands fa-html5 skill-icon" aria-hidden="true"></i>
+                <img
+                  src="assets/icons/html5.svg"
+                  alt="HTML"
+                  class="skill-icon"
+                />
                 <span>HTML</span>
               </div>
               <div class="skill-item card">
-                <i
-                  class="fa-brands fa-css3-alt skill-icon"
-                  aria-hidden="true"
-                ></i>
+                <img src="assets/icons/css3.svg" alt="CSS" class="skill-icon" />
                 <span>CSS</span>
               </div>
               <div class="skill-item card">
-                <i class="fa-brands fa-js skill-icon" aria-hidden="true"></i>
+                <img
+                  src="assets/icons/javascript.svg"
+                  alt="JavaScript"
+                  class="skill-icon"
+                />
                 <span>JavaScript</span>
               </div>
               <div class="skill-item card">
-                <i class="fa-brands fa-react skill-icon" aria-hidden="true"></i>
+                <img
+                  src="assets/icons/react.svg"
+                  alt="React"
+                  class="skill-icon"
+                />
                 <span>React</span>
               </div>
               <div class="skill-item card">
-                <i
-                  class="fa-brands fa-bootstrap skill-icon"
-                  aria-hidden="true"
-                ></i>
+                <img
+                  src="assets/icons/bootstrap.svg"
+                  alt="Bootstrap"
+                  class="skill-icon"
+                />
                 <span>Bootstrap</span>
               </div>
             </div>
           </div>
         </div>
 
-        <div class="tools-and-other-languages skill-card">
+        <div class="tools-and-other-languages">
           <div class="technologies">
             <h3 class="icon-description">Tools</h3>
             <div class="skills-list">
               <div class="skill-item card">
-                <i class="fa-solid fa-bolt skill-icon" aria-hidden="true"></i>
+                <img
+                  src="assets/icons/vite.svg"
+                  alt="Vite"
+                  class="skill-icon"
+                />
                 <span>Vite</span>
               </div>
               <div class="skill-item card">
-                <i
-                  class="fa-brands fa-git-alt skill-icon"
-                  aria-hidden="true"
-                ></i>
+                <img src="assets/icons/git.svg" alt="Git" class="skill-icon" />
                 <span>Git</span>
               </div>
               <div class="skill-item card">
-                <i
-                  class="fa-brands fa-github skill-icon"
-                  aria-hidden="true"
-                ></i>
+                <img
+                  src="assets/icons/github.png"
+                  alt="GitHub"
+                  class="skill-icon"
+                />
                 <span>GitHub</span>
               </div>
               <div class="skill-item card">
-                <i
-                  class="fa-solid fa-terminal skill-icon"
-                  aria-hidden="true"
-                ></i>
+                <img
+                  src="assets/icons/vscode.svg"
+                  alt="VS Code"
+                  class="skill-icon"
+                />
                 <span>VS Code</span>
               </div>
               <div class="skill-item card">
-                <i
-                  class="fa-solid fa-cloud-arrow-up skill-icon"
-                  aria-hidden="true"
-                ></i>
+                <img
+                  src="assets/icons/vercel.svg"
+                  alt="Vercel"
+                  class="skill-icon"
+                />
                 <span>Vercel</span>
               </div>
             </div>
@@ -217,11 +214,19 @@
             <h3 class="icon-description">Other Languages</h3>
             <div class="skills-list">
               <div class="skill-item card">
-                <i class="fa-solid fa-code skill-icon" aria-hidden="true"></i>
+                <img
+                  src="assets/icons/cplusplus.svg"
+                  alt="C++"
+                  class="skill-icon"
+                />
                 <span>C++</span>
               </div>
               <div class="skill-item card">
-                <i class="fa-brands fa-java skill-icon" aria-hidden="true"></i>
+                <img
+                  src="assets/icons/java.svg"
+                  alt="Java"
+                  class="skill-icon"
+                />
                 <span>Java</span>
               </div>
             </div>
@@ -229,12 +234,28 @@
         </div>
       </div>
     </section>
+
     <section class="projects section" id="projects">
       <h2 class="section-title">Projects</h2>
       <div class="projects-grid">
         <div class="project-card card">
+          <div class="project-preview">
+            <img
+              src="assets/simon.png"
+              alt="Simon Game screenshot"
+              class="project-img"
+            />
+          </div>
           <div class="project-info simon">
-            <h3><i class="icons fa-solid fa-gamepad"></i>Simon Game</h3>
+            <h3>
+              <img
+                src="assets/icons/gamepad.svg"
+                alt=""
+                class="icons ui-icon"
+                aria-hidden="true"
+              />
+              Simon Game
+            </h3>
             <p>
               A memory-based color sequence game with growing rounds, sound
               feedback, and event-driven game logic built entirely with the DOM
@@ -247,14 +268,25 @@
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <i class="icons fa-brands fa-github"></i> Code
+                <img
+                  src="assets/icons/github.svg"
+                  alt=""
+                  class="icons ui-icon"
+                  aria-hidden="true"
+                />
+                Code
               </a>
               <a
                 href="https://simon-game-taupe-phi.vercel.app/"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <i class="icons fa-solid fa-arrow-up-right-from-square"></i>
+                <img
+                  src="assets/icons/link.svg"
+                  alt=""
+                  class="icons ui-icon"
+                  aria-hidden="true"
+                />
                 Live Demo
               </a>
             </div>
@@ -262,8 +294,23 @@
         </div>
 
         <div class="project-card card">
+          <div class="project-preview">
+            <img
+              src="assets/calculator.png"
+              alt="Calculator app screenshot"
+              class="project-img"
+            />
+          </div>
           <div class="project-info">
-            <h3><i class="icons fa-solid fa-calculator"></i>Calculator</h3>
+            <h3>
+              <img
+                src="assets/icon/calculator.svg"
+                alt=""
+                class="icons ui-icon"
+                aria-hidden="true"
+              />
+              Calculator
+            </h3>
             <p>
               A fully functional calculator with chained operations, full
               keyboard support, backspace, and sign/percentage toggling — built
@@ -276,14 +323,25 @@
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <i class="icons fa-brands fa-github"></i>Code
+                <img
+                  src="assets/icons/github.svg"
+                  alt=""
+                  class="icons ui-icon"
+                  aria-hidden="true"
+                />
+                Code
               </a>
               <a
                 href="https://calculator-app-sigma-three-28.vercel.app/"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <i class="icons fa-solid fa-arrow-up-right-from-square"></i>
+                <img
+                  src="assets/icons/link.svg"
+                  alt=""
+                  class="icons ui-icon"
+                  aria-hidden="true"
+                />
                 Live Demo
               </a>
             </div>
@@ -291,8 +349,23 @@
         </div>
 
         <div class="project-card card">
+          <div class="project-preview">
+            <img
+              src="assets/quiz.png"
+              alt="Quiz App screenshot"
+              class="project-img"
+            />
+          </div>
           <div class="project-info">
-            <h3><i class="icons fa-solid fa-circle-question"></i>Quiz App</h3>
+            <h3>
+              <img
+                src="assets/icons/quiz.svg"
+                alt=""
+                class="icons ui-icon"
+                aria-hidden="true"
+              />
+              Quiz App
+            </h3>
             <p>
               An interactive multiple-choice quiz with dynamic question
               rendering, real-time scoring, and answer-locking to prevent
@@ -305,14 +378,25 @@
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <i class="icons fa-brands fa-github"></i> Code
+                <img
+                  src="assets/icons/github.png"
+                  alt=""
+                  class="icons ui-icon"
+                  aria-hidden="true"
+                />
+                Code
               </a>
               <a
                 href="https://quiz-app-phi-pink-47.vercel.app/"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <i class="icons fa-solid fa-arrow-up-right-from-square"></i>
+                <img
+                  src="assets/icons/link.svg"
+                  alt=""
+                  class="icons ui-icon"
+                  aria-hidden="true"
+                />
                 Live Demo
               </a>
             </div>
@@ -320,8 +404,23 @@
         </div>
 
         <div class="project-card card">
+          <div class="project-preview">
+            <img
+              src="assets/to do.png"
+              alt="To-Do List app screenshot"
+              class="project-img"
+            />
+          </div>
           <div class="project-info">
-            <h3><i class="icons fa-solid fa-list-check"></i>To-Do List</h3>
+            <h3>
+              <img
+                src="assets/icons/checkbox.svg"
+                alt=""
+                class="icons ui-icon"
+                aria-hidden="true"
+              />
+              To-Do List
+            </h3>
             <p>
               A task manager with add, delete, and complete functionality, built
               using dynamic DOM manipulation and clean event handling in vanilla
@@ -334,14 +433,25 @@
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <i class="icons fa-brands fa-github"></i> Code
+                <img
+                  src="assets/icons/github.png"
+                  alt=""
+                  class="icons ui-icon"
+                  aria-hidden="true"
+                />
+                Code
               </a>
               <a
                 href="https://to-do-list-lilac-three-17k8uu83xo.vercel.app/"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <i class="icons fa-solid fa-arrow-up-right-from-square"></i>
+                <img
+                  src="assets/icons/link.svg"
+                  alt=""
+                  class="icons ui-icon"
+                  aria-hidden="true"
+                />
                 Live Demo
               </a>
             </div>
@@ -349,6 +459,7 @@
         </div>
       </div>
     </section>
+
     <section class="contact section" id="contact">
       <h2 class="section-title">Get In Touch</h2>
       <p class="contact-sub">
@@ -357,7 +468,13 @@
 
       <div class="contact-links">
         <a href="mailto:abrehamabyu731@gmail.com" class="contact-item">
-          <i class="fa-solid fa-envelope"></i> abrehamabyu731@gmail.com
+          <img
+            src="assets/icons/gmail.svg"
+            alt=""
+            class="ui-icon"
+            aria-hidden="true"
+          />
+          abrehamabyu731@gmail.com
         </a>
         <a
           href="https://github.com/abrsh-builds"
@@ -365,7 +482,13 @@
           rel="noopener noreferrer"
           class="contact-item"
         >
-          <i class="fa-brands fa-github"></i> github.com/abrsh-builds
+          <img
+            src="assets/icons/github.svg"
+            alt=""
+            class="ui-icon"
+            aria-hidden="true"
+          />
+          github.com/abrsh-builds
         </a>
         <a
           href="https://www.linkedin.com/in/abreham-abyu-081906394/"
@@ -373,16 +496,23 @@
           rel="noopener noreferrer"
           class="contact-item"
         >
-          <i class="fa-brands fa-linkedin"></i> LinkedIn
+          <img
+            src="assets/icons/linkedin.svg"
+            alt=""
+            class="ui-icon"
+            aria-hidden="true"
+          />
+          LinkedIn
         </a>
       </div>
     </section>
+
     <footer>
       <p class="my-name">Abreham Abyu</p>
 
       <div class="footer-socials">
         <a href="tel:+251990271207" aria-label="Phone">
-          <i class="fa-solid fa-phone"></i>
+          <img src="assets/icons/phone.svg" alt="Phone" class="ui-icon" />
         </a>
         <a
           href="https://t.me/begenaye"
@@ -390,7 +520,7 @@
           rel="noopener noreferrer"
           aria-label="Telegram"
         >
-          <i class="fa-brands fa-telegram"></i>
+          <img src="assets/icons/telegram.svg" alt="Telegram" class="ui-icon" />
         </a>
         <a
           href="https://x.com/begenaye7"
@@ -398,7 +528,11 @@
           rel="noopener noreferrer"
           aria-label="X (Twitter)"
         >
-          <i class="fa-brands fa-x-twitter"></i>
+          <img
+            src="assets/icons/twitter.svg"
+            alt="X (Twitter)"
+            class="ui-icon"
+          />
         </a>
       </div>
 
