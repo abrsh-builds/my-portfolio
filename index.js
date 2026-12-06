@@ -1,38 +1,35 @@
 const typingWords = document.querySelector("#typing");
 const words = [
-  "Software Engineering Student",
   "Front-End Web Developer",
+  "Software Engineering Student",
   "JavaScript Programmer",
   "Future Full-Stack Developer",
 ];
 
 let wordsIndex = 0;
-let deleting = false;
+let isDeleting = false;
 let charIndex = 0;
-function typingEffect() {
+function wordsDisplay() {
   const currentWord = words[wordsIndex];
 
-  if (!deleting) {
+  if (isDeleting === false && currentWord.length < charIndex) {
+    isDeleting = true;
+  } else if (isDeleting === true && charIndex === 0) {
+    isDeleting = false;
+    wordsIndex = (wordsIndex + 1) % words.length;
+  } else if (isDeleting === false) {
     let text = currentWord.substring(0, charIndex++);
     typingWords.textContent = text === "" ? "\u200B" : text; //zero width space to help me h2 elemnt preserve height when empty
   } else {
     let text = currentWord.substring(0, charIndex--);
     typingWords.textContent = text === "" ? "\u200B" : text; //zero width space to help me h2 elemnt preserve height when empty
   }
+  const speed = isDeleting === false ? 115 : 45;
 
-  const speed = !deleting ? 115 : 45;
-  if (!deleting && currentWord.length < charIndex) {
-    deleting = true;
-  }
-  if (deleting && charIndex === 0) {
-    deleting = false;
-    wordsIndex = (wordsIndex + 1) % words.length;
-  }
-
-  setTimeout(typingEffect, speed);
+  setTimeout(wordsDisplay, speed);
 }
 
-typingEffect();
+wordsDisplay();
 
 const progress = document.querySelectorAll(".progress");
 window.addEventListener("scroll", () => {
