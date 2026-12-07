@@ -10,6 +10,7 @@ body {
   background-color: #0b0f19;
   color: #f3f4f6;
   font-family: "Inter", sans-serif;
+  margin: 0;
 }
 header {
   position: fixed;
@@ -34,9 +35,7 @@ nav {
   width: 100%;
   box-sizing: border-box;
 }
-section {
-  padding-top: 50px;
-}
+
 .purple {
   color: #8b5cf6;
 }
@@ -72,12 +71,26 @@ section {
   background: none;
   border-radius: 50%;
 }
+.section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 28px;
+}
+.section-title {
+  color: #8b5cf6;
+  font-family: "Inter";
+  font-weight: 100 900;
+  font-size: 2rem;
+}
 h1 {
   font-family: "Inter";
   font-weight: 100 900;
   margin-bottom: 0;
   color: #ffffff;
 }
+
 #typing {
   color: #8b5cf6;
   margin: 0;
@@ -185,24 +198,12 @@ h1 {
 }
 .acadamics-card h3 {
   font-size: 1.2rem;
-  color: #f7f0ff;
 }
 .acadamics-card p {
   font-size: 0.9rem;
   color: #b6a6c7;
 }
-.section {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-}
-.section-title {
-  color: #8b5cf6;
-  font-family: "Inter";
-  font-weight: 100 900;
-  font-size: 2rem;
-}
+
 .about-container {
   display: flex;
   gap: 2.5rem;
@@ -334,7 +335,7 @@ h1 {
   max-width: 165px;
   min-height: 96px;
   padding: 18px 12px;
-  display: xbox;
+  display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
@@ -362,14 +363,17 @@ h1 {
   overflow: hidden;
   background: #0b0f19;
   border: 1px solid #ffffff14;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .project-img {
   display: block;
-  width: 100%;
+  width: 70%;
   height: 100%;
   object-fit: cover;
-  object-position: top;
+  object-position: center;
   transition: transform 0.35s ease;
 }
 
@@ -395,6 +399,11 @@ h1 {
   flex-direction: column;
   flex: 1;
 }
+.project-info h3 {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
 .project-links {
   display: flex;
   gap: 1.2rem;
@@ -407,6 +416,8 @@ h1 {
   color: #8b5cf6;
   font-weight: 600;
   transition: color 0.2s ease;
+  display: flex;
+  align-items: center;
 }
 .project-links a:hover {
   color: #a78bfa;
