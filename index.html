@@ -32,16 +32,16 @@
 
     <section class="hero section" id="home">
       <div class="hero-text">
-        <div class="left">
+        <div class="hero-left">
           <h1>Abreham Abyu</h1>
 
           <h2 id="typing">Front-End Web Developer</h2>
 
           <p class="hero-desc">
-            Software Engineering student who builds fast, functional web
-            interfaces using modern JavaScript — from interactive tools to fully
-            responsive layouts. Currently advancing toward full-stack
-            development using React.
+            I'm a third-year Software Engineering student and Front-End Web
+            Developer building fast, responsive, and smooth web interfaces. I
+            enjoy turning ideas into interactive applications and solving
+            practical, real-world problems through clean code.
           </p>
           <div class="hero-socials">
             <div class="hero-github">
@@ -107,9 +107,9 @@
             <a href="#contact" class="btn secondary">Contact Me</a>
           </div>
         </div>
-        <div class="right">
+        <div class="hero-right">
           <div class="photo-placeholder">
-            <img src="assets/Avatar.jpg" alt="Abreham Abyu" />
+            <img src="assets/avatar.jpeg" alt="Abreham Abyu" />
           </div>
         </div>
       </div>
@@ -128,38 +128,56 @@
     <section class="about section" id="about">
       <h2 class="section-title">About Me</h2>
       <div class="about-container">
-        <div class="about-card card">
-          <h3>
-            <img
-              src="assets/icons/user-linear.svg"
-              alt=""
-              class="icons ui-icon"
-              aria-hidden="true"
-            />
-            Who I Am
-          </h3>
-          <p>
-            Third-year Software Engineering student at Bahir Dar University,
-            building real, functioning web applications. I focus on writing
-            clean, working code and building futuristic systems that can solve
-            real world problems.
-          </p>
+        <div class="about-main">
+          <div class="about-card card">
+            <h3>
+              <img
+                src="assets/icons/user-linear.svg"
+                alt=""
+                class="icons ui-icon"
+                aria-hidden="true"
+              />
+              Who I Am
+            </h3>
+            <p>
+              I'm a third-year Software Engineering student at Bahir Dar
+              University focused on building practical, interactive web
+              applications. I care about writing clear, maintainable code and
+              crafting interfaces that feel smooth and effortless to use.
+            </p>
+          </div>
+          <div class="about-card card">
+            <h3>
+              <img
+                src="assets/icons/goal-24.svg"
+                alt=""
+                class="icons ui-icon"
+                aria-hidden="true"
+              />
+              What I'm Working Toward
+            </h3>
+            <p>
+              I'm expanding my skills across modern React and full-stack
+              development so I can build complete, production-ready applications
+              from frontend to backend. I'm open to collaboration and job
+              opportunities.
+            </p>
+          </div>
         </div>
         <div class="about-card card">
           <h3>
             <img
-              src="assets/icons/goal-24.svg"
+              src="assets/icons/code-fill.svg"
               alt=""
               class="icons ui-icon"
               aria-hidden="true"
             />
-            What I'm Working Toward
+            How I Build
           </h3>
           <p>
-            Currently expanding into full-stack development by using React, with
-            the goal of building production-ready software as a full-stack
-            developer. I approach every project the same way: plan it, build it,
-            break it, and fix it until it's solid.
+            When I build, I focus on clean code, clear structure, and a reliable
+            user experience so every site feels natural, responsive, and easy
+            for people to use.
           </p>
         </div>
       </div>
@@ -294,7 +312,14 @@
     </section>
 
     <section class="projects section" id="projects">
-      <h2 class="section-title">Projects</h2>
+      <h2 class="section-title">Things I Built</h2>
+      <div class="projects-desc">
+        <h3>
+          A collection of projects where I've put my ideas into practice,
+          explored programming concepts, and developed my problem-solving
+          skills.
+        </h3>
+      </div>
       <div class="projects-grid">
         <div class="project-card card">
           <div class="project-preview">
@@ -315,9 +340,9 @@
               Simon Game
             </h3>
             <p>
-              A memory-based color sequence game with growing rounds, sound
-              feedback, and event-driven game logic built entirely with the DOM
-              and JavaScript.
+              An interactive memory game where players repeat increasingly
+              challenging sequences of colors and sounds. Built with JavaScript
+              to explore game logic, DOM manipulation, and event handling.
             </p>
 
             <div class="project-links">
@@ -370,9 +395,9 @@
               Calculator
             </h3>
             <p>
-              A fully functional calculator with chained operations, full
-              keyboard support, backspace, and sign/percentage toggling — built
-              with vanilla JavaScript state management, no libraries.
+              A functional calculator designed to handle everyday mathematical
+              operations, including chained calculations and keyboard
+              interactions.
             </p>
 
             <div class="project-links">
@@ -425,9 +450,9 @@
               Quiz App
             </h3>
             <p>
-              An interactive multiple-choice quiz with dynamic question
-              rendering, real-time scoring, and answer-locking to prevent
-              multiple submissions per question.
+              An interactive quiz application that displays questions, checks
+              answers, and tracks scores while providing a simple way to test
+              knowledge.
             </p>
 
             <div class="project-links">
@@ -480,9 +505,9 @@
               To-Do List
             </h3>
             <p>
-              A task manager with add, delete, and complete functionality, built
-              using dynamic DOM manipulation and clean event handling in vanilla
-              JavaScript.
+              A task management application that allows users to add, complete,
+              and remove tasks. A practical project for exploring dynamic
+              interfaces and JavaScript DOM manipulation.
             </p>
 
             <div class="project-links">
@@ -520,89 +545,241 @@
 
     <section class="contact section" id="contact">
       <h2 class="section-title">Contact Me</h2>
-      <p class="contact-sub">
-        Open to opportunities, feedback, or just a conversation.
-      </p>
+      <div class="contact-container">
+        <div class="contact-main">
+          <div class="contact-left">
+            <div class="contact-intro">
+              <h3>
+                <img
+                  src="assets/icons/talk-therapy.svg"
+                  alt="let's talk"
+                  class="skill-icon"
+                  style="display: inline; margin-right: 5px"
+                />
+                Let's Talk
+              </h3>
+              <br />
 
-      <div class="contact-links">
-        <a href="mailto:abrehamabyu731@gmail.com" class="contact-item">
-          <img
-            src="assets/icons/gmail.svg"
-            alt=""
-            class="ui-icon"
-            aria-hidden="true"
-          />
-          abrehamabyu731@gmail.com
-        </a>
-        <a
-          href="https://github.com/abrsh-builds"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="contact-item"
-        >
-          <img
-            src="assets/icons/github.png"
-            alt=""
-            class="ui-icon"
-            aria-hidden="true"
-          />
-          github.com/abrsh-builds
-        </a>
-        <a
-          href="https://www.linkedin.com/in/abreham-abyu-081906394/"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="contact-item"
-        >
-          <img
-            src="assets/icons/linkedin.svg"
-            alt=""
-            class="ui-icon"
-            aria-hidden="true"
-          />
-          LinkedIn
-        </a>
+              <p style="color: #8b93a8">
+                Feel free to reach out anytime. I am always Open to Job
+                opportunities, collaboration, feedback, or just a conversation.
+              </p>
+            </div>
+            <div class="line-breaker"></div>
+            <div class="contact-address">
+              <div class="skill-item">
+                <img
+                  src="assets/icons/baseline-email.svg"
+                  alt="email"
+                  class="skill-icon"
+                />
+              </div>
+              <div class="contact-address-desc">
+                <p>Email Address</p>
+                <p style="color: #8b93a8">abrehamabyu731@gmail.com</p>
+              </div>
+            </div>
+            <div class="contact-address">
+              <div class="skill-item">
+                <img
+                  src="assets/icons/telephone.svg"
+                  alt="phone"
+                  class="skill-icon"
+                />
+              </div>
+              <div class="contact-address-desc">
+                <p>Phone Number</p>
+                <p style="color: #8b93a8">+251990271207</p>
+              </div>
+            </div>
+            <div class="contact-address">
+              <div class="skill-item">
+                <img
+                  src="assets/icons/location-alt-2-filled.svg"
+                  alt="location"
+                  class="skill-icon"
+                />
+              </div>
+              <div class="contact-address-desc">
+                <p>Location</p>
+                <p style="color: #8b93a8">Bahir Dar,Ethiopia</p>
+              </div>
+            </div>
+            <div class="hero-socials contact-socials">
+              <div class="hero-phone">
+                <a
+                  href="tel:+251990271207"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img
+                    style="height: 35px; width: 35px"
+                    src="assets/icons/call-1.svg"
+                    alt=""
+                    aria-hidden="true"
+                  />
+                </a>
+              </div>
+              <div class="hero-github">
+                <a
+                  href="https://github.com/abrsh-builds"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img
+                    style="height: 40px; width: 40px"
+                    src="assets/icons/github (1).svg"
+                    alt=""
+                    aria-hidden="true"
+                  />
+                </a>
+              </div>
+              <div class="hero-linkedIn">
+                <a
+                  href="https://www.linkedin.com/in/abreham-abyu-081906394/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img
+                    style="height: 40px; width: 40px"
+                    src="assets/icons/linkedin (1).svg"
+                    alt=""
+                    aria-hidden="true"
+                  />
+                </a>
+              </div>
+              <div class="hero-telegram">
+                <a
+                  href="https://t.me/begenaye"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img
+                    style="height: 40px; width: 40px"
+                    src="assets/icons/outline-telegram.svg"
+                    alt=""
+                    aria-hidden="true"
+                  />
+                </a>
+              </div>
+              <div class="hero-twitter">
+                <a
+                  href="https://x.com/begenaye7"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img
+                    style="height: 30px; width: 30px"
+                    src="assets/icons/twitter 2.svg"
+                    alt=""
+                    aria-hidden="true"
+                  />
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="contact-right">
+            <form
+              class="contact-form"
+              action="https://formsubmit.co/abrehamabyu731@gmail.com"
+              method="POST"
+            >
+              <div class="form-info">
+                <h3>Send me a message</h3>
+              </div>
+
+              <div class="name-and-email">
+                <div class="form-name">
+                  <label for="name">Name</label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Your name"
+                  />
+                </div>
+
+                <div class="form-email">
+                  <label for="email">Email</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Your email"
+                  />
+                </div>
+              </div>
+
+              <div class="form-subject">
+                <label for="subject">Subject</label>
+                <select id="subject" name="subject">
+                  <option value="" disabled selected>Select a subject</option>
+                  <option value="project">Collaboration</option>
+                  <option value="collaboration">Job opportunity</option>
+                  <option value="opportunity">Discussion</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+
+              <div class="form-message">
+                <label for="message">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  placeholder="Write your message..."
+                  rows="6"
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn">Send Message</button>
+            </form>
+          </div>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:abrehamabyu731@gmail.com" class="contact-item">
+            <img
+              src="assets/icons/gmail.svg"
+              alt="email of abreham"
+              class="ui-icon"
+              aria-hidden="true"
+            />
+            abrehamabyu731@gmail.com
+          </a>
+          <a
+            href="https://github.com/abrsh-builds"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-item"
+          >
+            <img
+              src="assets/icons/github.png"
+              alt="github link"
+              class="ui-icon"
+              aria-hidden="true"
+            />
+            github.com/abrsh-builds
+          </a>
+          <a
+            href="https://www.linkedin.com/in/abreham-abyu-081906394/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-item"
+          >
+            <img
+              src="assets/icons/linkedin.svg"
+              alt="linkedin account"
+              class="ui-icon"
+              aria-hidden="true"
+            />
+            LinkedIn
+          </a>
+        </div>
       </div>
     </section>
 
     <footer>
       <p class="my-name">Abreham Abyu</p>
-
-      <div class="footer-socials">
-        <a href="tel:+251990271207" aria-label="Phone">
-          <img
-            src="assets/icons/telephone-solid.svg"
-            alt="Phone"
-            class="ui-icon"
-          />
-        </a>
-        <a
-          href="https://t.me/begenaye"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="Telegram"
-        >
-          <img
-            src="assets/icons/baseline-telegram.svg"
-            alt="Telegram"
-            class="ui-icon"
-          />
-        </a>
-        <a
-          href="https://x.com/begenaye7"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="X (Twitter)"
-        >
-          <img
-            src="assets/icons/twitter (1).svg"
-            alt="X (Twitter)"
-            class="ui-icon"
-          />
-        </a>
-      </div>
-
-      <p class="footer-year">&copy; 2026 All Rights Reserved</p>
+      <p class="footer-year">&copy;2026 All Rights Reserved</p>
     </footer>
 
     <script src="index.js" charset="UTF-8"></script>
