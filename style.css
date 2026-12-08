@@ -109,16 +109,14 @@ h1 {
 }
 
 .photo-placeholder {
-  width: 100%;
-  max-width: 400px;
-  aspect-ratio: 1/1;
-  height: 400px;
-  border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
+  max-width: 450px;
+  height: 450px;
+  aspect-ratio: 1/1;
+  mask-image: radial-gradient(circle, black 66%, transparent 70%);
   font-size: 4rem;
-  box-shadow: 0 0 35px #41268140;
   margin: 0 auto;
   animation: motion 4s ease-in-out infinite;
 }
@@ -132,23 +130,24 @@ h1 {
 .hero {
   margin-top: 50px;
 }
+.hero-text {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 18px 24px;
+  gap: 7.8rem;
+}
 
-.left {
+.hero-left {
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
   align-items: center;
   gap: 1rem;
 }
-.hero-text {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 18px 24px;
-  gap: 9rem;
-}
+
 .hero-desc {
-  font-size: 1.4rem;
+  font-size: 1.3rem;
   color: #8b93a8;
 }
 
@@ -157,6 +156,9 @@ h1 {
   justify-content: center;
   align-items: center;
   gap: 0.8rem;
+}
+.hero-socials div:hover {
+  transform: translateY(-10px);
 }
 .buttons {
   display: flex;
@@ -297,7 +299,7 @@ h1 {
   height: 4px;
   border-radius: 10px;
   background: linear-gradient(90deg, #6d28d9, #8b5cf6);
-  margin-top: 1.25rem;
+  margin-top: 0.5rem;
 }
 
 .skill-card {
@@ -460,6 +462,168 @@ h1 {
   color: #8b5cf6;
   border-color: #8b5cf6;
 }
+.contact-container {
+  padding: 50px 28px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6rem;
+}
+.contact-left {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding-left: 50px;
+  gap: 1.5rem;
+  flex: 1;
+}
+.contact-intro {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 0;
+}
+.contact-intro h3,
+p {
+  margin: 0;
+}
+
+.contact-address {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 2rem;
+}
+.contact-address p {
+  margin: 0.2rem;
+}
+.contact-socials {
+  margin-top: 2rem;
+  justify-content: flex-start;
+}
+
+/* CONTACT FORM */
+.contact-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* FORM HEADING */
+.form-info h3 {
+  color: #f3f4f6;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.5rem;
+  margin: 0;
+}
+
+/* NAME AND EMAIL */
+.name-and-email {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.2rem;
+}
+
+/* FORM GROUPS */
+.form-name,
+.form-email,
+.form-subject,
+.form-message {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+/* LABELS */
+.contact-form label {
+  color: #f3f4f6;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/* INPUTS, SELECT AND TEXTAREA */
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  width: 100%;
+  padding: 14px 16px;
+  background: #0b0f19;
+  border: 1px solid #ffffff20;
+  border-radius: 12px;
+  color: #f3f4f6;
+  font-family: "Inter", sans-serif;
+  font-size: 0.9rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+/* PLACEHOLDER */
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: #8b93a8;
+}
+
+/* FOCUS EFFECT */
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+  border-color: #8b5cf6;
+  box-shadow: 0 0 12px #8b5cf640;
+}
+
+/* SELECT */
+.contact-form select {
+  cursor: pointer;
+}
+
+.contact-form select option {
+  background: #111827;
+  color: #f3f4f6;
+}
+
+/* MESSAGE */
+.contact-form textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+/* SEND BUTTON */
+.send-btn {
+  align-self: flex-start;
+  padding: 14px 25px;
+  background: linear-gradient(90deg, #6d28d9, #8b5cf6);
+  border: 1px solid #8b5cf633;
+  border-radius: 12px;
+  color: #ffffff;
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+  font-size: 0.95rem;
+  cursor: pointer;
+  box-shadow: 0 0 18px #8b5cf640;
+  transition: all 0.3s ease;
+}
+
+.send-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 25px #8b5cf680;
+}
+
+.send-btn span {
+  margin-left: 8px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .name-and-email {
+    grid-template-columns: 1fr;
+  }
+
+  .send-btn {
+    width: 100%;
+  }
+}
 
 footer {
   text-align: center;
@@ -505,7 +669,7 @@ footer {
     height: 325px;
   }
 
-  .right {
+  .hero-right {
     order: -1;
   }
 
