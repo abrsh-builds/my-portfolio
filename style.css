@@ -1,11 +1,3 @@
-html {
-  scroll-behavior: smooth;
-  overflow-x: hidden;
-  max-width: 100%;
-}
-* {
-  box-sizing: border-box;
-}
 body {
   background-color: #0b0f19;
   color: #f3f4f6;
@@ -60,33 +52,25 @@ nav {
 .logo {
   font-size: 1.2rem;
   font-family: "JetBrains Mono";
-  font-weight: 550;
+  font-weight: 700;
 }
 
-.logo i {
-  box-shadow:
-    0 0 5px #8b5cf6,
-    0 0 15px #8b5cf6,
-    0 0 30px #8b5cf6;
-  background: none;
-  border-radius: 50%;
-}
 .section {
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  padding: 50px 28px;
+  padding: 50px 60px;
 }
 .section-title {
   color: #8b5cf6;
   font-family: "Inter";
-  font-weight: 100 900;
+  font-weight: 700;
   font-size: 2rem;
 }
 h1 {
   font-family: "Inter";
-  font-weight: 100 900;
+  font-weight: 700;
   margin-bottom: 0;
   color: #ffffff;
 }
@@ -98,8 +82,6 @@ h1 {
   font-style: italic;
   font-weight: 100 800;
   white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
   max-width: 100%;
 }
 @keyframes motion {
@@ -147,9 +129,10 @@ h1 {
 }
 
 .hero-desc {
-  text-align: center;
+  letter-spacing: 1.4px;
   font-size: 1.3rem;
   color: #8b93a8;
+  text-align: center;
 }
 
 .hero-socials {
@@ -209,7 +192,7 @@ h1 {
   font-size: 1.15rem;
   color: #b6a6c7;
 }
-.about-container{
+.about-container {
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -218,6 +201,9 @@ h1 {
 .about-main {
   display: flex;
   gap: 2.5rem;
+  margin: 50px;
+}
+.about-additional {
   margin: 50px;
 }
 .card {
@@ -257,7 +243,6 @@ h1 {
   font-size: 1.1rem;
   color: #8b93a8;
   letter-spacing: 0.5px;
-
 }
 
 .skill-container {
@@ -311,7 +296,6 @@ h1 {
   max-width: 400px;
   width: 100%;
   text-align: center;
- 
 }
 
 .icon-description {
@@ -378,9 +362,8 @@ h1 {
 }
 .projects-desc h3 {
   font-weight: 300;
-  f
 }
-.projects-grid {
+.projects-container {
   display: grid;
   grid-template-columns: repeat(2, minmax(280px, 570px));
   gap: 2.5rem;
@@ -407,7 +390,7 @@ h1 {
   transition: transform 0.35s ease;
 }
 
-.projects-grid {
+.projects-container {
   display: grid;
   grid-template-columns: repeat(2, minmax(280px, 570px));
   gap: 2.5rem;
@@ -500,9 +483,7 @@ h1 {
   align-items: center;
   justify-content: flex-start;
   flex-direction: column;
-  padding-left: 50px;
-  gap: 1.5rem;
-  flex: 1;
+  flex: 1.4;
 }
 .contact-intro {
   display: flex;
@@ -510,9 +491,17 @@ h1 {
   justify-content: flex-start;
   gap: 0;
 }
-.contact-intro h3,
-p {
+.contact-desc,
+.contact-text {
   margin: 0;
+}
+.contact-text {
+  color: #8b93a8;
+}
+.contact-address-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
 }
 
 .contact-address {
@@ -532,21 +521,21 @@ p {
 }
 
 .contact-form {
-  width: 80%;
+  width: 100%;
   display: flex;
   flex-direction: column;
+  justify-content: center;
   gap: 1.5rem;
 }
 .form-info h3 {
-  color: #f3f4f6;
+  color: #ffffff;
   font-family: "Space Grotesk", sans-serif;
   font-size: 1.5rem;
   margin: 0;
 }
 .name-and-email {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 1.2rem;
+  display: flex;
+  gap: 3rem;
 }
 
 .form-name,
@@ -605,7 +594,7 @@ footer {
   margin-top: 2rem;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 965px) {
   nav {
     justify-content: center;
     gap: 0;
@@ -638,9 +627,16 @@ footer {
   .btn {
     text-align: center;
   }
+  .acadamics-card p {
+    text-align: center;
+  }
   .about-main {
     flex-direction: column;
     gap: 2.5rem;
+    margin: 20px;
+  }
+  .about-additional {
+    margin: 20px;
   }
   .skills-main,
   .tools-and-other-languages {
@@ -662,19 +658,23 @@ footer {
   .line-breaker {
     margin: 1.25rem auto 0;
   }
-  .projects-grid {
+  .projects-container {
     grid-template-columns: minmax(280px, 550px);
     justify-content: center;
+    gap: 4rem;
   }
-  .contact-main{
+  .contact-main {
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    max-width: 70%;
   }
-  .contact-right{
-    padding-left: 40px;
+  .contact-left {
+    max-width: 80%;
   }
-
+  .contact-right {
+    padding-right: 40px;
+  }
 }
 
 @media (max-width: 480px) {
@@ -711,12 +711,20 @@ footer {
   .card {
     font-size: 1rem;
   }
-
-  .tech-icons {
-    font-size: 20px;
+  .contact-main {
+    padding: 0;
+    width: 100%;
   }
-
-  .brand {
-    font-size: 2rem;
+  .contact-left {
+    max-width: 100%;
+  }
+  .contact-intro,
+  .contact-address-container {
+    max-width: 78%;
+  }
+  .contact-right {
+    max-width: fit-content;
+    padding: 0;
+    margin-bottom: 2rem;
   }
 }

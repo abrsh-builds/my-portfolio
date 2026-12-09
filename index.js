@@ -24,6 +24,7 @@ function wordsDisplay() {
     let text = currentWord.substring(0, charIndex--);
     typingWords.textContent = text === "" ? "\u200B" : text; //zero width space to help me h2 elemnt preserve height when empty
   }
+
   const speed = isDeleting === false ? 115 : 45;
 
   setTimeout(wordsDisplay, speed);
