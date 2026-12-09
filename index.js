@@ -32,27 +32,12 @@ function wordsDisplay() {
 
 wordsDisplay();
 
-const progress = document.querySelectorAll(".progress");
 window.addEventListener("scroll", () => {
   const header = document.querySelector("header");
   if (window.scrollY > 50) {
     header.classList.add("scrolled");
   } else {
     header.classList.remove("scrolled");
-  }
-});
-
-window.addEventListener("scroll", () => {
-  const skillSection = document.getElementById("skills");
-  const top = skillSection.getBoundingClientRect().top;
-  if (top < window.innerHeight - 100) {
-    progress.forEach((progress) => {
-      progress.style.width = progress.dataset.width + "%";
-    });
-  } else {
-    progress.forEach((progress) => {
-      progress.style.width = "0%";
-    });
   }
 });
 
