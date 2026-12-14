@@ -10,7 +10,6 @@ header {
   width: 100%;
   z-index: 1000;
   background: #0b0f1cd9;
-  transition: background 0.3s ease;
   text-align: center;
 }
 .scrolled {
@@ -50,6 +49,8 @@ nav {
   color: #8b5cf6;
 }
 .logo {
+  text-decoration: none;
+  color: #f3f4f6;
   font-size: 1.2rem;
   font-family: "JetBrains Mono";
   font-weight: 700;
@@ -80,14 +81,9 @@ h1 {
   margin: 0;
   font-family: "JetBrains Mono";
   font-style: italic;
-  font-weight: 100 800;
+  font-weight: 700;
   white-space: nowrap;
   max-width: 100%;
-}
-@keyframes motion {
-  50% {
-    transform: translateY(-15px);
-  }
 }
 
 .photo-placeholder {
@@ -97,10 +93,8 @@ h1 {
   max-width: 450px;
   height: 450px;
   aspect-ratio: 1/1;
-  mask-image: radial-gradient(circle, black 66%, transparent 70%);
   font-size: 4rem;
   margin: 0 auto;
-  animation: motion 4s ease-in-out infinite;
 }
 
 .photo-placeholder img {
@@ -150,7 +144,6 @@ h1 {
 }
 .btn {
   text-decoration: none;
-  background-color: #0b0f19;
   background: linear-gradient(90deg, #6d28d9, #8b5cf6);
   border: 1px solid #8b5cf633;
   border-radius: 40px;
@@ -213,7 +206,6 @@ h1 {
   flex-direction: column;
   gap: 13px;
   background: #111827b3;
-  backdrop-filter: blur(12px);
   border: 1px solid #ffffff14;
   border-radius: 18px;
   transition: transform 0.3s ease;
@@ -229,10 +221,8 @@ h1 {
 }
 .ui-icon {
   display: inline-block;
-  width: 1.1em;
-  height: 1.1em;
-  object-fit: contain;
-  vertical-align: -0.15em;
+  width: 1.1rem;
+  height: 1.1rem;
 }
 .about-card h3 {
   display: flex;
@@ -347,11 +337,10 @@ h1 {
   width: 34px;
   height: 34px;
   object-fit: contain;
-  transition: transform 0.25s ease;
 }
 
-.skill-item.card:hover .skill-icon {
-  transform: scale(1.12);
+.skill-item.card:hover {
+  transform: translateY(-5px);
 }
 .projects-desc {
   max-width: 60%;
@@ -387,7 +376,6 @@ h1 {
   height: 100%;
   object-fit: cover;
   object-position: center;
-  transition: transform 0.35s ease;
 }
 
 .projects-container {
@@ -431,39 +419,7 @@ h1 {
 .project-links a:hover {
   color: #a78bfa;
 }
-.contact-sub {
-  color: #8b93a8;
-  text-align: center;
-  margin-bottom: 1.5rem;
-}
 
-.contact-links {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 14px;
-}
-
-.contact-item {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  text-decoration: none;
-  color: #f3f4f6;
-  font-weight: 600;
-  padding: 12px 24px;
-  background: #111827b3;
-  border: 1px solid #ffffff14;
-  border-radius: 40px;
-  transition:
-    color 0.2s ease,
-    border-color 0.2s ease;
-}
-
-.contact-item:hover {
-  color: #8b5cf6;
-  border-color: #8b5cf6;
-}
 .contact-container {
   display: flex;
   align-items: center;
@@ -558,7 +514,7 @@ h1 {
 .contact-form textarea {
   width: 100%;
   padding: 14px 16px;
-  background: #0b0f19;
+  background: transparent;
   border: 1px solid #7c7676ab;
   border-radius: 12px;
   color: #f3f4f6;
@@ -578,6 +534,33 @@ h1 {
 }
 .contact-form textarea {
   min-height: 150px;
+}
+
+.contact-links {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #f3f4f6;
+  font-weight: 600;
+  padding: 12px 24px;
+  background: #111827b3;
+  border: 1px solid #ffffff14;
+  border-radius: 40px;
+  transition:
+    color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.contact-item:hover {
+  color: #8b5cf6;
 }
 form .btn {
   align-self: center;
