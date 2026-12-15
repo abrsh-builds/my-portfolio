@@ -11,11 +11,10 @@ header {
   z-index: 1000;
   background: #0b0f1cd9;
   text-align: center;
-}
-.scrolled {
   backdrop-filter: blur(14px);
-  box-shadow: 0 5px 20px #00000080;
+  box-shadow: 0 5px 40px #00000080;
 }
+
 nav {
   display: flex;
   justify-content: space-between;
@@ -299,7 +298,6 @@ h1 {
   display: grid;
   grid-template-columns: repeat(3, minmax(110px, 1fr));
   justify-content: center;
-  justify-items: center;
   gap: 14px;
   text-align: center;
 }
