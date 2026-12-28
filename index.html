@@ -609,11 +609,7 @@
             </div>
           </div>
           <div class="contact-right">
-            <form
-              class="contact-form"
-              action="https://formsubmit.co/abrehamabyu731@gmail.com"
-              method="POST"
-            >
+            <form class="contact-form" action="contact.php" method="POST">
               <div class="form-info">
                 <h3>Send me a message</h3>
               </div>
@@ -642,12 +638,12 @@
 
               <div class="form-subject">
                 <label for="subject">Subject</label>
-                <select id="subject" name="subject">
+                <select id="subject" name="subject" required>
                   <option value="" disabled selected>Select a subject</option>
-                  <option value="project">Collaboration</option>
-                  <option value="collaboration">Job opportunity</option>
-                  <option value="opportunity">Discussion</option>
-                  <option value="other">Other</option>
+                  <option value="Collaboration">Collaboration</option>
+                  <option value="Job opportunity">Job opportunity</option>
+                  <option value="Discussion">Discussion</option>
+                  <option value="Other">Other</option>
                 </select>
               </div>
 
@@ -656,12 +652,15 @@
                 <textarea
                   id="message"
                   name="message"
+                  required
                   placeholder="Write your message..."
                   rows="6"
                 ></textarea>
               </div>
 
-              <button type="submit" class="btn">Send Message</button>
+              <button type="submit" name="send" class="btn">
+                Send Message
+              </button>
             </form>
           </div>
         </div>
