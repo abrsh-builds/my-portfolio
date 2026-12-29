@@ -1,8 +1,11 @@
 <?php
 if (isset($_POST["send"])) {
     $subject = $_POST["subject"];
-    $message = $_POST["message"];
+    $message = "Name: " . $_POST["name"] . "\n";
+    $message = $message . "Email: " . $_POST["email"] . "\n";
+    $message = $message . "Message: " . $_POST["message"];
     $to = "abrehamabyu731@gmail.com";
+
 
     if (mail($to, $subject, $message)) {
         echo "Message sent successfully!";
