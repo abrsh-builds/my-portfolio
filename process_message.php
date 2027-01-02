@@ -38,12 +38,11 @@ if (!mysqli_stmt_execute($statement)) {
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <main class="section">
-      <div class="card">
-        <h1>Thank you!</h1>
-        <p>Your message has been saved.</p>
-        <a class="btn" href="index.html#contact">Click to go back to the site</a>
-      </div>
-    </main>
+   <div class="acadamics-card">
+      <h1>Thank you!</h1>
+      <p>Your message has been saved.</p>
+      <a class="btn" href="index.html">Back</a>
+    </div>
+ 
   </body>
 </html>
